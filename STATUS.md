@@ -3,12 +3,12 @@
 | Field | Value |
 |-------|-------|
 | **Status** | ✅ `DASHBOARD_READY` |
-| **Last Run** | 2026-12-01T00:48:52.708603+00:00 |
-| **Last Scraped Post ID** | 12602967 |
+| **Last Run** | 2026-12-02T09:57:35.576368+00:00 |
+| **Last Scraped Post ID** | 12604995 |
 | **Last Scraped Page** | 1 |
-| **Total Posts Scraped** | 1529 |
-| **Total Posts Summarized** | 1529 |
-| **Processed IDs Count** | 1529 |
+| **Total Posts Scraped** | 1542 |
+| **Total Posts Summarized** | 1542 |
+| **Processed IDs Count** | 1542 |
 
 ## Quick Reference
 
@@ -18,4 +18,4 @@
 - **Sync**: `python run.py sync`
 
 ---
-*Auto-generated at 2026-12-01T00:48:59.876913+00:00*
+*Auto-generated at 2026-12-02T09:57:58.955895+00:00*
