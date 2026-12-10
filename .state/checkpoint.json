@@ -1,7 +1,7 @@
 {
-  "last_scraped_post_id": "12614982",
+  "last_scraped_post_id": "12615777",
   "last_scraped_page": 1,
-  "last_run_timestamp": "2026-12-09T09:00:42.588334+00:00",
+  "last_run_timestamp": "2026-12-10T02:07:24.511249+00:00",
   "processed_post_ids": [
     "12365706",
     "12378084",
@@ -1622,11 +1622,21 @@
     "12614782",
     "12614760",
     "12614699",
-    "12614555"
+    "12614555",
+    "12615777",
+    "12615701",
+    "12615651",
+    "12615457",
+    "12615315",
+    "12615290",
+    "12615218",
+    "12615199",
+    "12615189",
+    "12615080"
   ],
   "pipeline_phase": "DASHBOARD_READY",
   "error_message": null,
-  "total_posts_scraped": 1620,
-  "total_posts_summarized": 1620,
-  "_saved_at": "2026-12-09T09:00:53.831749+00:00"
+  "total_posts_scraped": 1630,
+  "total_posts_summarized": 1630,
+  "_saved_at": "2026-12-10T02:07:41.676001+00:00"
 }
